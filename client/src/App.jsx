@@ -1,11 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import './App.css';
-import {
-  Pin, Archive as ArchiveIcon, Trash2, Pencil, RotateCcw, Search,
-  LogOut, Loader2, CheckCircle2, Folder, Plus, X,
-  FileText, Sparkles, User, Mail, Smartphone, MapPin,
-  AtSign, Lock, Shield, StickyNote, History, Save, Clock
-} from 'lucide-react';
+import { Pin, Archive as ArchiveIcon, Trash2, Pencil, RotateCcw, Search, LogOut, Loader2, CheckCircle2, Folder, Plus, X, FileText, Sparkles, User, Mail, Smartphone, MapPin, AtSign, Lock, Shield, StickyNote, History, Save, Clock } from 'lucide-react';
 import { AppStateProvider, useAppState } from './AppStateContext';
 import CrashRecoveryModal from './CrashRecoveryModal';
 import VersionHistoryPanel from './VersionHistoryPanel';
